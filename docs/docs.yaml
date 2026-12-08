@@ -8,3 +8,6 @@ docs:
   operations:
     name: Эксплуатация
     path: operations.md
+  services:
+    name: Сервисы
+    path: services.md
